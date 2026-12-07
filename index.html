@@ -4,52 +4,74 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Personal website for Jennifer Ketler, including a portfolio of digital marketing projects, writing, and art.">
-
-    <title>Jen Ketler | Portfolio</title>
-
-    <!-- External CSS Stylesheet -->
-    <link rel="stylesheet" href="style.css">
+    <title>Jen Ketler | Under Construction</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
 </head>
 
 <body>
 
-    <!-- Header -->
-    <header>
-        <h1>Hey. Hi. Hello. I'm Jen.</h1>
+    <main class="scene">
 
-        <nav>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+        <!-- Static background image -->
+        <img class="background" src="images/background.png" alt="Background image">
 
-    <!-- Main Content -->
-    <main>
-        <section id="home">
-            <h2>Welcome</h2>
-            <p>Coming Soon!</p>
-        </section>
+        <!-- Go to LinkedIn page -->
+        <a class="image-link link-1" href="https://www.linkedin.com/in/jkets" target="_blank" rel="noopener noreferrer">
+            <img src="images/linkedin-button.png" alt="Go to LinkedIn page">
+        </a>
 
-        <section id="about">
-            <h2>About</h2>
-            <p>Information about your website or business.</p>
-        </section>
+        <!-- Open new email -->
+        <a class="image-link link-2" href="mailto:jen.ketler@gmail.com">
+            <img src="images/email-button.png" alt="Send me an email">
+        </a>
+        
+        <div class="carousel">
 
-        <section id="contact">
-            <h2>Contact</h2>
-            <p>Your contact information goes here.</p>
-        </section>
+            <div class="slides">
+
+                <!-- SLIDE ONE -->
+                <section class="slide">
+                    <img class="nice-things"
+                        src="images/Andrew-Lewry.png" alt="Andrew Lewry">
+                </section>
+
+                <!-- SLIDE TWO -->
+                <section class="slide" hidden>
+                    <img class="nice-things"
+                        src="images/Julia-Brandwin-Glait.png" alt="Julia Brandwin Glait">
+                    <!-- Add clickable images here -->
+                </section>
+
+                <!-- SLIDE THREE -->
+                <section class="slide" hidden>
+                    <img class="nice-things"
+                        src="images/Anna-Marie-Roper.png" alt="Anna-Marie Roper">
+                </section>
+
+                <!-- SLIDE FOUR -->
+                <section class="slide" hidden>
+                    <img class="nice-things"
+                        src="images/Dominic-Abate.png" alt="Dominic Abate">
+                </section>
+
+            </div>
+
+            <!-- LEFT NAVIGATION ARROW -->
+            <button class="arrow previous"
+                    type="button"
+                    aria-label="Previous slide">
+                <img src="images/left-arrow.png" alt="">
+            </button>
+
+            <!-- RIGHT NAVIGATION ARROW -->
+            <button class="arrow next"
+                    type="button"
+                    aria-label="Next slide">
+                <img src="images/right-arrow.png" alt="">
+            </button>
+        </div>
     </main>
-
-    <!-- Footer -->
-    <footer>
-        <p>&copy; 2026 Jennifer Ketler. All rights reserved.</p>
-    </footer>
 
 </body>
 </html>
-
